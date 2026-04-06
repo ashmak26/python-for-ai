@@ -1,5 +1,5 @@
 import requests
-latitude = 48.85 #Paris latitude
+latitude = 48.85 #Paris latitude details
 longitude = 2.35 #Paris longitude
 url = f"https://api.open-meteo.com/v1/forecast?latitude={latitude}&longitude={longitude}&current_weather=true"
 response = requests.get(url)
@@ -18,7 +18,7 @@ print("Current weather in Paris:", current_weather['time'], current_weather['tem
     'current_units': {
         'temperature_2m': '°C'
     },
-    'current': {
+    'current': {x`
         'time': '2025-08-01T08:30',
         'temperature_2m': 20.0
     }
